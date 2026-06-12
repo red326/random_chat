@@ -277,6 +277,6 @@ while maintaining the original license.
 
 ### 🌍 Connect • Chat • Meet New People
 
-**Built with ❤️ by Red_Ghost**
+**Built by Red_Ghost**
 
 ⭐ Star the repository if you found this project useful.
